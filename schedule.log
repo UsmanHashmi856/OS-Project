@@ -1,0 +1,204 @@
+=== SCHEDULER LOG: rr (q=2) ===
+[t=0] Job P1 arrived (burst=5)
+[t=0] Job P1 started
+[t=1] Job P2 arrived (burst=3)
+[t=2] Job P3 arrived (burst=8)
+[t=2] Job P1 preempted (remaining=3)
+[t=2] Job P2 started
+[t=4] Job P2 preempted (remaining=1)
+[t=4] Job P3 started
+[t=6] Job P3 preempted (remaining=6)
+[t=6] Job P1 resumed (remaining=3)
+[t=8] Job P1 preempted (remaining=1)
+[t=8] Job P2 resumed (remaining=1)
+[t=9] Job P2 finished
+[t=9] Job P3 resumed (remaining=6)
+[t=11] Job P3 preempted (remaining=4)
+[t=11] Job P1 resumed (remaining=1)
+[t=12] Job P1 finished
+[t=12] Job P3 resumed (remaining=4)
+[t=16] Job P3 finished
+=== SCHEDULER LOG: fcfs (q=2) ===
+[t=0] Job P1 arrived (burst=5)
+[t=0] Job P1 started
+[t=1] Job P2 arrived (burst=3)
+[t=2] Job P3 arrived (burst=8)
+[t=5] Job P1 finished
+[t=5] Job P2 started
+[t=8] Job P2 finished
+[t=8] Job P3 started
+[t=16] Job P3 finished
+=== SCHEDULER LOG: sjf (q=2) ===
+[t=0] Job P1 arrived (burst=5)
+[t=0] Job P1 started
+[t=1] Job P2 arrived (burst=3)
+[t=2] Job P3 arrived (burst=8)
+[t=5] Job P1 finished
+[t=5] Job P2 started
+[t=8] Job P2 finished
+[t=8] Job P3 started
+[t=16] Job P3 finished
+=== SCHEDULER LOG: srtf (q=2) ===
+[t=0] Job P1 arrived (burst=5)
+[t=0] Job P1 started
+[t=1] Job P2 arrived (burst=3)
+[t=1] Job P1 preempted (remaining=4)
+[t=1] Job P2 started
+[t=2] Job P3 arrived (burst=8)
+[t=4] Job P2 finished
+[t=4] Job P1 resumed (remaining=4)
+[t=8] Job P1 finished
+[t=8] Job P3 started
+[t=16] Job P3 finished
+=== SCHEDULER LOG: rr (q=2) ===
+[t=0] Job P1 arrived (burst=5)
+[t=0] Job P1 started
+[t=1] Job P2 arrived (burst=3)
+[t=2] Job P3 arrived (burst=8)
+[t=2] Job P1 preempted (remaining=3)
+[t=2] Job P2 started
+[t=4] Job P2 preempted (remaining=1)
+[t=4] Job P3 started
+[t=6] Job P3 preempted (remaining=6)
+[t=6] Job P1 resumed (remaining=3)
+[t=8] Job P1 preempted (remaining=1)
+[t=8] Job P2 resumed (remaining=1)
+[t=9] Job P2 finished
+[t=9] Job P3 resumed (remaining=6)
+[t=11] Job P3 preempted (remaining=4)
+[t=11] Job P1 resumed (remaining=1)
+[t=12] Job P1 finished
+[t=12] Job P3 resumed (remaining=4)
+[t=16] Job P3 finished
+=== SCHEDULER LOG: fcfs (q=2) ===
+[t=0] Job P1 arrived (burst=9)
+[t=0] Job P2 arrived (burst=2)
+[t=0] Job P3 arrived (burst=4)
+[t=0] Job P4 arrived (burst=1)
+[t=0] Job P1 started
+[t=9] Job P1 finished
+[t=9] Job P2 started
+[t=11] Job P2 finished
+[t=11] Job P3 started
+[t=15] Job P3 finished
+[t=15] Job P4 started
+[t=16] Job P4 finished
+=== SCHEDULER LOG: sjf (q=2) ===
+[t=0] Job P1 arrived (burst=9)
+[t=0] Job P2 arrived (burst=2)
+[t=0] Job P3 arrived (burst=4)
+[t=0] Job P4 arrived (burst=1)
+[t=0] Job P4 started
+[t=1] Job P4 finished
+[t=1] Job P2 started
+[t=3] Job P2 finished
+[t=3] Job P3 started
+[t=7] Job P3 finished
+[t=7] Job P1 started
+[t=16] Job P1 finished
+=== SCHEDULER LOG: srtf (q=2) ===
+[t=0] Job P1 arrived (burst=9)
+[t=0] Job P2 arrived (burst=2)
+[t=0] Job P3 arrived (burst=4)
+[t=0] Job P4 arrived (burst=1)
+[t=0] Job P4 started
+[t=1] Job P4 finished
+[t=1] Job P2 started
+[t=3] Job P2 finished
+[t=3] Job P3 started
+[t=7] Job P3 finished
+[t=7] Job P1 started
+[t=16] Job P1 finished
+=== SCHEDULER LOG: rr (q=2) ===
+[t=0] Job P1 arrived (burst=9)
+[t=0] Job P2 arrived (burst=2)
+[t=0] Job P3 arrived (burst=4)
+[t=0] Job P4 arrived (burst=1)
+[t=0] Job P1 started
+[t=2] Job P1 preempted (remaining=7)
+[t=2] Job P2 started
+[t=4] Job P2 finished
+[t=4] Job P3 started
+[t=6] Job P3 preempted (remaining=2)
+[t=6] Job P4 started
+[t=7] Job P4 finished
+[t=7] Job P1 resumed (remaining=7)
+[t=9] Job P1 preempted (remaining=5)
+[t=9] Job P3 resumed (remaining=2)
+[t=11] Job P3 finished
+[t=11] Job P1 resumed (remaining=5)
+[t=16] Job P1 finished
+=== SCHEDULER LOG: fcfs (q=2) ===
+[t=0] Job P1 arrived (burst=4)
+[t=0] Job P1 started
+[t=4] Job P1 finished
+[t=7] Job P2 arrived (burst=10)
+[t=7] Job P2 started
+[t=8] Job P3 arrived (burst=2)
+[t=9] Job P4 arrived (burst=1)
+[t=10] Job P5 arrived (burst=3)
+[t=17] Job P2 finished
+[t=17] Job P3 started
+[t=19] Job P3 finished
+[t=19] Job P4 started
+[t=20] Job P4 finished
+[t=20] Job P5 started
+[t=23] Job P5 finished
+=== SCHEDULER LOG: sjf (q=2) ===
+[t=0] Job P1 arrived (burst=4)
+[t=0] Job P1 started
+[t=4] Job P1 finished
+[t=7] Job P2 arrived (burst=10)
+[t=7] Job P2 started
+[t=8] Job P3 arrived (burst=2)
+[t=9] Job P4 arrived (burst=1)
+[t=10] Job P5 arrived (burst=3)
+[t=17] Job P2 finished
+[t=17] Job P4 started
+[t=18] Job P4 finished
+[t=18] Job P3 started
+[t=20] Job P3 finished
+[t=20] Job P5 started
+[t=23] Job P5 finished
+=== SCHEDULER LOG: srtf (q=2) ===
+[t=0] Job P1 arrived (burst=4)
+[t=0] Job P1 started
+[t=4] Job P1 finished
+[t=7] Job P2 arrived (burst=10)
+[t=7] Job P2 started
+[t=8] Job P3 arrived (burst=2)
+[t=8] Job P2 preempted (remaining=9)
+[t=8] Job P3 started
+[t=9] Job P4 arrived (burst=1)
+[t=10] Job P3 finished
+[t=10] Job P5 arrived (burst=3)
+[t=10] Job P4 started
+[t=11] Job P4 finished
+[t=11] Job P5 started
+[t=14] Job P5 finished
+[t=14] Job P2 resumed (remaining=9)
+[t=23] Job P2 finished
+=== SCHEDULER LOG: rr (q=2) ===
+[t=0] Job P1 arrived (burst=4)
+[t=0] Job P1 started
+[t=4] Job P1 finished
+[t=7] Job P2 arrived (burst=10)
+[t=7] Job P2 started
+[t=8] Job P3 arrived (burst=2)
+[t=9] Job P4 arrived (burst=1)
+[t=9] Job P2 preempted (remaining=8)
+[t=9] Job P3 started
+[t=10] Job P5 arrived (burst=3)
+[t=11] Job P3 finished
+[t=11] Job P4 started
+[t=12] Job P4 finished
+[t=12] Job P2 resumed (remaining=8)
+[t=14] Job P2 preempted (remaining=6)
+[t=14] Job P5 started
+[t=16] Job P5 preempted (remaining=1)
+[t=16] Job P2 resumed (remaining=6)
+[t=18] Job P2 preempted (remaining=4)
+[t=18] Job P5 resumed (remaining=1)
+[t=19] Job P5 finished
+[t=19] Job P2 resumed (remaining=4)
+[t=23] Job P2 finished
