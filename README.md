@@ -1,4 +1,4 @@
-**Mini CPU Scheduler – Operating Systems Lab Project**
+##**Mini CPU Scheduler – Operating Systems Lab Project**##
 
 A multithreaded CPU scheduling simulator developed in C/C++ using POSIX threads, semaphores, mutexes, pipes, processes, and shared memory.
 
